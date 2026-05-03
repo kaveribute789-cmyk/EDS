@@ -1,0 +1,102 @@
+1.1.1 
+#Type Content here...
+m=float(input())
+v=float(input())
+p=m*v
+print(f'{p:.2f}kgm/s')
+
+1.1.2
+#write your code here...
+import math
+n = int(input())
+if 0 <=n<= 9:
+	print(n **2)
+elif 10 <=n<= 99:
+	print(f"{math.sqrt(n):.2f}")
+elif 100 <=n<= 999:
+	print(f"{n ** (1/3):.2f}")
+else:
+	print("Invalid")
+
+  1.1.3 
+  from datetime import date
+
+#write your code here...
+date1 = input().strip()
+date2 = input().strip()
+y1,m1,d1 = map(int, date1.split('-'))
+y2,m2,d2 = map(int, date2.split('-'))
+d1 = date(y1,m1,d1)
+d2 = date(y2,m2,d2)
+print((d2-d1).days)
+
+1.1.4
+#write your code here...
+num = int(input())
+
+reversed_num = int(str(num)[::-1])
+print(reversed_num)
+
+1.1.5
+#write your code here...
+num = int(input())
+for i in range(1,11):
+	print(f"{num} x {i} = {num*i}")
+
+1.2.1
+n = int(input())
+marks = list(map(int, input().split()))
+
+failed = False
+for m in marks:
+	if m < 40:
+		failed=True
+		break
+
+
+if failed:
+	print("Fail")
+else:
+	total = sum(marks)
+	agg = total / n
+
+	print("Aggregate Percentage: "f"{ agg:.2f}")
+
+	if agg > 75:
+		print("Grade: Distinction")
+	elif agg >= 60:
+		print("Grade: First Division")
+	elif agg >= 50:
+		print("Grade: Second Division")
+    	elif agg >= 40:
+		print("Grade: Third Division")
+
+    1.2.2
+    def fibonacci(n):
+	if n == 1:
+		return 0 
+	elif n == 2:
+		return 1
+	else:
+		return fibonacci(n-1) + fibonacci(n-2)
+n = int(input())
+for i in range(1, n + 1):
+	print(fibonacci(i), end=" ")
+
+  1.2.3 
+  n = int(input())
+for i in range(1, n + 1):
+	for j in range(i):
+		print("* ",end="")
+	print()
+
+  1.2.4
+  n = int(input())
+for i in range(1, n + 1):
+	for j in range(1,i + 1):
+		print(j, end=" ")
+	print()
+
+
+  
+
